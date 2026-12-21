@@ -1,0 +1,5 @@
+package com.spi.entity;
+
+public class User {
+
+}

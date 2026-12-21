@@ -1,0 +1,11 @@
+package com.spi.entity;
+
+import jakarta.persistence.GenerationType;
+
+@Entity
+@Table(name="tblUser")
+public class User {
+   @Id	
+   @GeneratedValue(strategy=GenerationType.IDENTITY)
+   private int uid;
+}

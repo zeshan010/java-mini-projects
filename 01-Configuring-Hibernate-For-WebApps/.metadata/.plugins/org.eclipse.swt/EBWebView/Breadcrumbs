@@ -1,0 +1,30 @@
+34:12:26 Memory Pressure: Moderate
+34:12:36 Memory Pressure: Moderate
+34:12:38 Microsoft.Shutdown.OnWindowClosing
+34:12:38 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+34:12:38 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+34:12:38 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+34:12:38 Microsoft.Shutdown.TabStripModel.CloseTabs
+34:12:38 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+34:12:38 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+34:12:38 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+34:12:38 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+34:12:38 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+34:12:38 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+34:12:38 Tab8 RenderProcessGone
+34:12:38 Microsoft.UnloadController.ClearUnloadState
+34:12:38 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+34:12:38 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+34:12:38 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+34:12:38 Microsoft.UnloadController.ClearUnloadState
+34:12:38 Browser8 Close Tab8 at 0
+34:12:38 Microsoft.Shutdown.OnWindowClosing
+34:12:38 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+34:12:38 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+34:12:38 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+34:12:38 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+34:12:38 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+34:12:38 Widget Closed: WebView2MinimalFrame
+34:12:38 Microsoft.UnloadController.TabStripEmpty
+34:12:38 Widget Closed: WebView2MinimalFrame
+34:12:38 Microsoft.UnloadController.HasCompletedUnloadProcessing_True

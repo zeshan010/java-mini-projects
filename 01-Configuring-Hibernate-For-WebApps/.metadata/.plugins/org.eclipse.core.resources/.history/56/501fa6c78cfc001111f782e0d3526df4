@@ -1,0 +1,18 @@
+package com.spi.util;
+
+import jakarta.servlet.ServletContextEvent;
+import jakarta.servlet.ServletContextListener;
+import jakarta.servlet.annotation.WebListener;
+
+@WebListener
+public class AppContextListener implements ServletContextListener {
+     public static void servletInitialized(ServletContextEvent event) {
+    	 HibernateUtil.init();
+    	 System.out.println("Application Initialized,Hibernate initialized");
+     }
+     
+     public static void servletDestroyed(ServletContextEvent event) {
+    	 HibernateUtil.shutdown();
+    	 System.out.println("Application Stopped,Hibernate terminated");
+     }
+}

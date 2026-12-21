@@ -1,0 +1,22 @@
+INDEX VERSION 1.134+C:\Users\Zeeshan\OneDrive\Desktop\Project\01-Configuring-Hibernate-For-WebApps\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1068716806.index
+1347389812.index
+243869918.index
+2035603802.index
+946998934.index
+2017684637.index
+1222174487.index
+1226125127.index
+2926993441.index
+1445351565.index
+973295008.index
+3894617559.index
+4752193.index
+724265036.index
+923416905.index
+1141959225.index
+2354445279.index
+1956129579.index
+93247472.index
+4110302804.index
